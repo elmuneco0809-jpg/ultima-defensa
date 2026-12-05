@@ -1,5 +1,5 @@
-// Caché sin conexión de Última Defensa: Reborn (versión df75e9ecffbb).
-const CACHE = 'ud-reborn-df75e9ecffbb';
+// Caché sin conexión de Última Defensa: Reborn (versión 3e3175b36657).
+const CACHE = 'ud-reborn-3e3175b36657';
 const FILES = ["./","index.html","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","icons/apple-touch-icon.png"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
